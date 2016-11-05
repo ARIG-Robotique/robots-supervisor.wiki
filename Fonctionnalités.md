@@ -1,12 +1,11 @@
-# Fonctionnalités
-
+# Général
 * liste des robots (ip) : réel ou simu
 * choix d'un robot online => Live
 * choix d'un robot offline => Historique
 
-## Live
+# Live
 
-### Infos 
+## Infos 
 
 * stats système (load, ram, etc)
 * position sur la map
@@ -16,13 +15,13 @@
 * détails du mouvement en cours
 * log
 
-### Actions
+## Actions
 
 * aller a / avancer / tourner
 * activer une action
 * activer actionneur
 
-## Historique
+# Historique
 
 * liste des matchs disponibles (date et heure)
 * choix d'un match
