@@ -1,7 +1,9 @@
 # Général
 * liste des robots (ip) : réel ou simu
-* choix d'un robot online => Live
-* choix d'un robot offline => Historique
+* choix d'un robot
+  * online => Live
+  * offline => Historique
+  * changement de mode possible
 
 # Live
 
